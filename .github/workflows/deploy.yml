@@ -29,6 +29,10 @@ jobs:
       - name: Compilar aplicación web
         run: npm run build:web
 
+      - name: Redirigir raíz directo a /play/
+        run: |
+          echo '<meta http-equiv="refresh" content="0; url=./play/" />' > dist-web/index.html
+
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
 
