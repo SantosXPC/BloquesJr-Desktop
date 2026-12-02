@@ -1,3 +1,4 @@
+<!--
 # Contributing
 
 Thanks for your interest in **ScratchJr Reborn** — a modernized desktop port of
@@ -42,3 +43,4 @@ By contributing you agree to license your contribution under the same terms.
 
 The original ScratchJr: [LLK/ScratchJr](https://github.com/LLK/scratchjr) by MIT.
 The original desktop port: [JustSch/ScratchJr-Desktop](https://github.com/JustSch/ScratchJr-Desktop).
+-->
