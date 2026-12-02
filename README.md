@@ -1,3 +1,4 @@
+<!--
 <p align="center">
   <img src="docs/scratchjr-reborn-banner.jpg" alt="ScratchJr Desktop Reborn Banner" width="100%">
 </p>
@@ -76,3 +77,4 @@ Built on the open-source work of:
 - **Desktop & Community Adaptations**: [`jfo8000/ScratchJr-Desktop`](https://github.com/jfo8000/ScratchJr-Desktop), [`JustSch/ScratchJr-Desktop`](https://github.com/JustSch/ScratchJr-Desktop), [`wangzongjun/ScratchJr`](https://github.com/wangzongjun/ScratchJr), [`patdx/scratchjr`](https://github.com/patdx/scratchjr), and [SQL.js](https://github.com/sql-js/sql.js).
 
 Scratch and ScratchJr are trademarks of Massachusetts Institute of Technology, which does not sponsor, endorse, or authorize this content. Licensed under the [BSD 3-Clause License](LICENSE).
+-->
