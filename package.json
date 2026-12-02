@@ -1,9 +1,9 @@
 {
-    "name": "ScratchJr",
-    "productName": "ScratchJr",
+    "name": "bloquesjr-web",
+    "productName": "bloquesjr-web",
     "version": "2.16.0",
     "private": true,
-    "description": "ScratchJr Desktop Edition",
+    "description": "bloquesjr-web Desktop Edition",
     "main": "build/main.js",
     "scripts": {
         "start": "electron-forge start",
@@ -29,7 +29,7 @@
         "postinstall": "node scripts/patch-for-node26.js && node scripts/build-renderer.js"
     },
     "keywords": [],
-    "author": "ScratchJr - Open Source Community Port",
+    "author": "bloquesjr-web - Open Source Community Port",
     "license": "BSD-3-Clause",
     "app-copyright": "Copyright (c) 2016, Massachusetts Institute of Technology",
     "engines": {
